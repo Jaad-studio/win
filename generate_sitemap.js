@@ -15,7 +15,7 @@ const CITIES = [
   "tulette", "suze-la-rousse", "joyeuse"
 ];
 
-const BASE_URL = "https://artisanwinaud.fr";
+const BASE_URL = "https://www.winaud-artisan.fr";
 
 const currentDate = new Date().toISOString().split('T')[0];
 
