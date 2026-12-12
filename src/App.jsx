@@ -5,6 +5,7 @@ import { Routes, Route, useParams } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import Blog from './pages/Blog';
 import BlogPost from './pages/BlogPost';
+import TvMediaSection from './components/TvMediaSection';
 
 const WhatsAppIcon = ({ className }) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor">
@@ -16,6 +17,10 @@ const faqData = [
   {
     question: "Intervenez-vous en urgence sur Tournon, Loriol ou Valence ?",
     answer: "Oui, absolument. En tant qu'artisan couvreur réactif, nous assurons un service de dépannage 24h/24 et 7j/7. En cas de fuite de toiture ou de tuiles envolées, nous intervenons en urgence pour effectuer une mise hors d'eau (bâchage) afin de protéger votre intérieur. Que vous cherchiez un couvreur sur Tournon, un artisan couvreur à Loriol, ou un spécialiste couverture sur Valence et ses alentours, nous nous déplaçons très rapidement."
+  },
+  {
+    question: "Réalisez-vous l'étanchéité de toiture-terrasse et la pose de tuiles canal traditionnelles ?",
+    answer: "Tout à fait. Spécialistes de la couverture en Drôme et Ardèche, nous intervenons pour l'étanchéité de toitures-terrasses et toits plats avec pose de membranes EPDM durables ou calandrage bitumineux. Nous sommes également experts dans la pose et la rénovation de toitures en tuiles canal traditionnelles sur plaques sous tuiles (PST) pour conserver l'aspect authentique provençal de votre maison."
   },
   {
     question: "Le devis est-il vraiment gratuit ?",
@@ -40,6 +45,82 @@ const faqData = [
   {
     question: "Faites-vous la recherche de fuite de toiture et le traitement de charpente ?",
     answer: "Absolument. En tant qu'artisan couvreur premium, Artisan Winaud est spécialisé dans la recherche de fuite de toiture avec méthode d'investigation poussée pour détecter la moindre infiltration. Nous appliquons également des traitements de charpente hautement curatifs et préventifs (contre les capricornes et insectes xylophages) pour assurer l'intégrité de la structure en bois de votre maison en Drôme/Ardèche."
+  },
+  {
+    question: "Intervenez-vous pour la rénovation de toiture en tuiles romanes ou l'entretien de la zinguerie avant l'hiver ?",
+    answer: "Tout à fait. Spécialistes de la toiture dans le sud de la France, nous maîtrisons parfaitement les techniques de pose et de rénovation complète des toitures en tuiles romanes (tuiles mécaniques à fort galbe). De plus, nous proposons un forfait d'entretien ciblé pour vérifier systématiquement votre zinguerie (gouttières, chêneaux, solins) afin de la préparer avant l'hiver et prévenir toute fuite ou débordement."
+  },
+  {
+    question: "Intervenez-vous pour la réparation de gouttières en zinc et la réfection de faîtage ?",
+    answer: "Oui, notre équipe de couvreurs-zingueurs est experte dans la réparation de gouttières fuyantes par soudure à l'étain. Nous assurons aussi la réfection complète de faîtage (scellé au mortier ou pose à sec avec closoir ventilé) pour garantir une étanchéité absolue de votre toiture face aux tempêtes en Drôme et Ardèche (26/07)."
+  },
+  {
+    question: "Réalisez-vous l'isolation de toiture par l'extérieur (Sarking) et la pose d'écran de sous-toiture ?",
+    answer: "Oui. Pour optimiser le confort thermique de vos combles sans perdre d'espace, nous réalisons l'isolation de toiture par la méthode Sarking. Nous assurons également la pose d'écran de sous-toiture HPV, une protection indispensable contre les infiltrations de neige poudreuse et les vents violents comme le Mistral, garantissant la longévité de votre couverture en Vallée du Rhône."
+  },
+  {
+    question: "Quel vitrage choisir pour le remplacement de Velux et comment isoler ses combles ?",
+    answer: "Pour le remplacement de vos fenêtres de toit Velux à Valence et alentours, nous recommandons le vitrage Tout Confort Velux qui arrête 86% de la chaleur en été. Pour l'isolation de vos combles par l'intérieur sous rampants ou combles perdus, nous réalisons la pose de laine de roche soufflée (très économique et incombustible) ou de laine/fibre de bois, l'isolant biosourcé idéal offrant le meilleur déphasage thermique contre la canicule en Drôme-Ardèche."
+  },
+  {
+    question: "Intervenez-vous pour une fuite de cheminée ou l'installation de gouttières en aluminium ?",
+    answer: "Absolument. Une fuite autour de la cheminée provient souvent d'un abergement défectueux, que nous réparons ou remplaçons sur-mesure. Nous proposons également l'installation de gouttières en aluminium, une solution durable et esthétique pour votre toiture en Ardèche et dans la Drôme."
+  },
+  {
+    question: "Comment réagir en cas de fuite de toiture après un orage violent ?",
+    answer: "Après un fort orage ou un épisode de grêle en Drôme/Ardèche, il est crucial d'inspecter vos plafonds. Si vous constatez une infiltration, notre équipe intervient en urgence pour une recherche de fuite de toiture approfondie, la mise hors d'eau immédiate (bâchage), et la réparation de tuiles cassées ou d'abergements de cheminée endommagés."
+  },
+  {
+    question: "Pourquoi la ventilation des combles est-elle essentielle pour votre charpente ?",
+    answer: "Une bonne ventilation des combles empêche la condensation et la formation de moisissures qui pourraient pourrir votre charpente en bois. Nous installons des chatières de ventilation et des closoirs ventilés lors de la réfection de faîtage pour garantir la pérennité de votre isolation et de votre toiture."
+  },
+  {
+    question: "Comment choisir entre gouttière zinc et alu à Romans-sur-Isère ?",
+    answer: "Pour vos travaux de zinguerie à Romans-sur-Isère et dans la Drôme, le choix entre la gouttière en zinc classique et le profilé en aluminium laqué dépend de vos critères esthétiques et budgétaires. Artisan Winaud assure également le nettoyage de toiture complet et le démoussage préventif pour préserver l'imperméabilité de vos tuiles romanes."
+  },
+  {
+    question: "Que faire en cas de fuite au niveau de la noue de toiture en zinc ?",
+    answer: "La noue de toiture en zinc est le canal de jonction entre deux pans de toit, ce qui en fait une zone très sensible aux infiltrations d'eau et aux débris. Si vous suspectez une fuite, nos artisans couvreurs-zingueurs en Drôme/Ardèche réalisent une réparation ou rénovation complète de votre noue en zinc sur-mesure pour rétablir une étanchéité parfaite à 100 %."
+  },
+  {
+    question: "Comment se déroule la prise en charge après sinistre (grêle, tempête) et comment comparer les devis ?",
+    answer: "Suite à un sinistre lié à la grêle ou au vent en Drôme/Ardèche, nous intervenons rapidement pour sécuriser votre toit. Nous fournissons des devis détaillés et transparents ligne par ligne (matériaux, zinguerie, garantie décennale) indispensables pour votre assureur. Il est conseillé de comparer les devis de toiture sur la base des matériaux inclus et de s'assurer que le nettoyage du chantier est mentionné."
+  },
+  {
+    question: "Proposez-vous la toiture en zinc à joint debout pour les faibles pentes ?",
+    answer: "Oui, tout à fait. Pour les extensions contemporaines ou les toitures à faible pente (dès 5%), notre équipe réalise la pose de toiture en zinc à joint debout. Cette technique moderne assure une étanchéité absolue à 100% sans fixations apparentes et offre une durabilité exceptionnelle de plus de 80 ans sans aucun entretien."
+  },
+  {
+    question: "Quand doit-on procéder au remplacement de tuiles cassées ou envolées ?",
+    answer: "Dès que vous constatez une tuile manquante ou brisée après un fort coup de vent ou une tempête de Mistral, il est crucial d'agir vite. Le remplacement de tuiles cassées ou envolées sur votre couverture en Drôme-Ardèche évite que les infiltrations d'eau n'endommagent l'isolation thermique et la charpente en bois de votre toit. Nos couvreurs interviennent en urgence."
+  },
+  {
+    question: "Quel est le rôle du solin de toiture et quand faut-il refaire son étanchéité ?",
+    answer: "Le solin de toiture assure l'étanchéité indispensable aux points de raccordement entre votre couverture et les parties maçonnées (souches de cheminée, murs mitoyens, acrotères). Si vous remarquez des traces d'humidité ou d'infiltration d'eau le long d'un mur, la réfection de solin de toiture en plomb plissé, zinc ou mortier hydrofuge est requise pour éliminer toute fuite, notamment lors des pluies d'orage en Drôme/Ardèche."
+  },
+  {
+    question: "Comment fonctionne le traitement hydrofuge de toiture et quand l'appliquer ?",
+    answer: "Le traitement hydrofuge incolore ou rénovateur coloré crée un effet perlant autonettoyant sur vos tuiles romanes ou canal. Il empêche l'eau de pluie d'imprégner la tuile, évite la prolifération de mousses et prévient l'effritement causé par le gel hivernal en Drôme-Ardèche."
+  },
+  {
+    question: "Pourquoi privilégier la pose d'un closoir ventilé à sec pour la réfection de faîtage ?",
+    answer: "Lors de la réparation de faîtière, la pose à sec avec un closoir ventilé souple remplace avantageusement le mortier traditionnel. Il assure une ventilation optimale de la sous-toiture, s'adapte aux dilatations thermiques sans se fissurer et offre une étanchéité absolue face aux coups de vent et tempêtes."
+  },
+  {
+    question: "Pourquoi privilégier l'habillage de planche de rive en alu et un faîtage avec closoir ventilé ?",
+    answer: "L'habillage de planche de rive en alu laqué (ou zinc) protège durablement vos dessous de toit, bandeaux de toiture et charpente contre le pourrissement et l'humidité sans aucun entretien de peinture ou lasure. Concernant le sommet de votre toit, la pose d'un closoir ventilé de faîtage à sec assure une ventilation optimale de la charpente en bois et une étanchéité souple qui résiste aux tempêtes de Mistral et au gel en Drôme/Ardèche, prévenant ainsi les fissures inévitables sur les faîtages scellés au mortier de ciment."
+  },
+  {
+    question: "Proposez-vous le bâchage de toiture en urgence et la pose de gouttières havraises ou nantaises ?",
+    answer: "Tout à fait. En cas d'intempéries, d'infiltration soudaine ou de sinistre (grêle, tempête), nous intervenons rapidement 24h/24 et 7j/7 pour réaliser un bâchage de toiture en urgence et une mise hors d'eau immédiate afin de protéger votre charpente et votre plafond. Nous intervenons sur Valence, Romans et tout le secteur Drôme-Ardèche."
+  },
+  {
+    question: "Pourquoi faire poser un écran de sous-toiture HPV lors d'une réfection de charpente et zinguerie ?",
+    answer: "Lors d'une réfection de toiture ou de charpente en Drôme-Ardèche, la pose d'un écran de sous-toiture HPV (Hautement Perméable à la Vapeur) crée une barrière étanche contre les infiltrations de neige poudreuse et les pluies battantes poussées par le Mistral. Associé à une zinguerie sur-mesure (gouttières zinc ou aluminium), il protège durablement l'isolant thermique et les bois de charpente."
+  },
+  {
+    question: "Rénovez-vous les toitures de maisons anciennes en pierre avec génoises et tuiles canal en Drôme-Ardèche ?",
+    answer: "Oui, Artisan Winaud est spécialisé dans la rénovation de couvertures sur maisons anciennes en pierre, mas et bâtisses de village en Drôme et Ardèche. Nous maîtrisons la pose de tuiles canal traditionnelles (avec tri et réemploi possible des tuiles de couvert d'origine), la reprise de génoises, les solins compatibles à la chaux et la zinguerie sur-mesure dans le respect des règles PLU et ABF."
   }
 ];
 
@@ -301,9 +382,9 @@ function Home() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
-              className="mt-6 text-xl md:text-2xl text-gray-400 max-w-3xl mx-auto leading-relaxed"
+              className="mt-6 text-lg md:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed font-normal"
             >
-              Artisan couvreur spécialiste à <span className="text-white font-medium">{actualCity}</span>. Que vous ayez besoin d'un couvreur à Tournon, d'une réparation à Loriol ou d'une zinguerie sur mesure à Valence, notre expertise locale est garantie. Nous protégeons ce qui compte le plus pour vous.
+              Artisan couvreur-zingueur spécialiste à <span className="text-white font-semibold">{actualCity}</span> et région. Rénovation de toiture, charpente, zinguerie et <strong className="text-white">dépannage urgence fuite 24h/7j</strong>.
             </motion.p>
 
             <motion.div 
@@ -351,8 +432,9 @@ function Home() {
         </div>
       </section>
 
-      {/* Trust Banner is now replaced by Trust Badges visually above, so we transition immediately into the 3-Step Method */}
-      
+      {/* Passage Télévision M6 */}
+      <TvMediaSection />
+
       {/* Notre Méthode en 3 Étapes */}
       <section className="py-24 bg-white/[0.02] relative border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

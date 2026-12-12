@@ -12,7 +12,23 @@ const CITIES = [
   "mirmande", "saulce-sur-rhone", "la-coucourde", "montboucher-sur-jabron",
   "chateauneuf-du-rhone", "malataverne", "allan", "espeluche", "montjoyer",
   "pont-de-l-isere", "chateauneuf-sur-isere", "saint-marcel-les-valence", "lamastre", "chatuzange-le-goubet", "alixan",
-  "tulette", "suze-la-rousse", "joyeuse"
+  "tulette", "suze-la-rousse", "joyeuse", "beaumont-les-valence", "rochemaure", "cruas",
+  "saint-donat-sur-l-herbasse", "boffres", "saint-jean-de-muzols", "bourg-de-peage", "le-pouzin", "saint-rambert-d-albon", "saint-agreve", "les-vans", "le-cheylard",
+  "la-begude-de-mazenc", "chomerac", "rochegude", "davezieux", "grignan", "peaugres",
+  "mercurol-veaunes", "saint-jean-en-royans", "mours-saint-eusebe",
+  "la-roche-de-glun", "buis-les-baronnies", "vernoux-en-vivarais",
+  "montmeyran", "vogue", "clerieux", "soyons", "saillans", "largentiere",
+  "chateauneuf-de-galaure", "vassieux-en-vercors", "les-oillieres",
+  "marsanne", "baix", "coux",
+  "montelier", "upie", "saint-marcel-d-ardeche",
+  "albon", "boucieu-le-roi", "satillieu",
+  "cliousclat", "la-laupie", "condillac",
+  "anneyron", "mirabel-aux-baronnies", "saint-etienne-de-fontbellon",
+  "merindol-les-oliviers", "saint-marcel-les-sauzet", "chateauneuf-de-bordette",
+  "valgorge", "saint-romain-de-lerps", "taulignan",
+  "valaurie", "mirabel-et-blacons", "saint-sauveur-de-montagut",
+  "crozes-hermitage", "saint-barthelemy-le-plane", "saint-jean-de-galaure",
+  "charmes-sur-l-herbasse", "alboussiere"
 ];
 
 const BASE_URL = "https://www.winaud-artisan.fr";

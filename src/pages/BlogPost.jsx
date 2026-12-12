@@ -25,9 +25,11 @@ export default function BlogPost() {
       <Helmet>
         <title>{post.title} | Blog Artisan Winaud</title>
         <meta name="description" content={post.excerpt} />
+        <link rel="canonical" href={`https://www.winaud-artisan.fr/blog/${post.slug}`} />
         <meta property="og:title" content={post.title} />
         <meta property="og:description" content={post.excerpt} />
-        <meta property="og:image" content={`https://artisanwinaud.fr${post.imageUrl}`} />
+        <meta property="og:url" content={`https://www.winaud-artisan.fr/blog/${post.slug}`} />
+        <meta property="og:image" content={`https://www.winaud-artisan.fr${post.imageUrl}`} />
       </Helmet>
       
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
