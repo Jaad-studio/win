@@ -121,6 +121,14 @@ const faqData = [
   {
     question: "Rénovez-vous les toitures de maisons anciennes en pierre avec génoises et tuiles canal en Drôme-Ardèche ?",
     answer: "Oui, Artisan Winaud est spécialisé dans la rénovation de couvertures sur maisons anciennes en pierre, mas et bâtisses de village en Drôme et Ardèche. Nous maîtrisons la pose de tuiles canal traditionnelles (avec tri et réemploi possible des tuiles de couvert d'origine), la reprise de génoises, les solins compatibles à la chaux et la zinguerie sur-mesure dans le respect des règles PLU et ABF."
+  },
+  {
+    question: "Intervenez-vous pour renforcer ou réparer une charpente affaissée sans déposer tout le toit ?",
+    answer: "Oui. Lorsqu'une panne fléchit, qu'un chevron est abîmé par une fuite ou qu'une pièce de charpente se fissure, nous réalisons un diagnostic structurel gratuit. Selon l'état des bois, nous intervenons par moisage de poutres, ajout de jambes de force ou remplacement partiel de chevrons, sablières et liteaux traités classe 2, avec reprise de l'étanchéité (écran HPV et zinguerie) sous garantie décennale."
+  },
+  {
+    question: "Comment sécuriser les rives et arêtiers de votre toiture contre les rafales de Mistral en Drôme-Ardèche ?",
+    answer: "Les rives et arêtiers sont les zones les plus exposées à l'arrachement par le vent et aux fissures dues au gel. Chez Artisan Winaud, nous remplaçons les mortiers fissurés par une pose à sec avec closoir ventilé sur les arêtiers, des tuiles de rive à rabat ou des bandes de rive en zinc ou aluminium laqué, et une fixation mécanique renforcée des tuiles en périphérie (panetonnage, vis inox ou crochets tempête) conforme aux normes en vallée du Rhône."
   }
 ];
 

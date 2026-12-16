@@ -1076,5 +1076,119 @@ Les finitions font toute la différence sur une maison de caractère :
 Toute réfection de toiture modifiant l'aspect extérieur (changement de teinte de tuiles, ajout d'une fenêtre de toit, création d'un faîtage ventilé) nécessite une **Déclaration Préalable de travaux (DP)** en mairie. En périmètre protégé, l'avis de l'ABF encadre strictement les teintes et matériaux autorisés.
 
 **Artisan Winaud**, couvreur-zingueur basé à Loriol-sur-Drôme et intervenant sur Valence, Montélimar, Crest et toute la Drôme-Ardèche, vous accompagne du diagnostic gratuit jusqu'à la réception des travaux sous **garantie décennale**. Appelez directement le **06 58 22 08 49** pour planifier votre étude sur place.`
+  },
+  {
+    id: "renforcement-reparation-charpente-bois",
+    slug: "renforcement-reparation-charpente-bois-drome-ardeche",
+    title: "Renforcement et réparation de charpente bois : quand et comment sécuriser votre toit en Drôme-Ardèche ?",
+    excerpt: "Pannes fléchies, chevrons affaiblis par l'humidité, sablières abîmées ou surcharge hivernale : découvrez comment diagnostiquer et renforcer une charpente sans tout déposer.",
+    date: "2026-12-14",
+    author: "Winaud Artisan",
+    category: "Expertise Artisanale",
+    imageUrl: "/images/charpente.png",
+    content: `## Pourquoi une charpente en bois s'affaiblit-elle avec le temps ?
+
+Véritable squelette de votre maison, la charpente supporte en permanence le poids des tuiles, de l'isolation et des aléas climatiques. En Drôme et en Ardèche, les toitures subissent des contraintes particulièrement intenses : rafales de Mistral dépassant régulièrement les 100 km/h, fortes chaleurs estivales dans la vallée du Rhône, pluies cévenoles et épisodes de neige lourde sur les reliefs du Vercors ou du plateau ardéchois.
+
+Avec les décennies, ces sollicitations mécaniques et climatiques peuvent provoquer un **affaissement localisé**, des fissures sur les pièces porteuses ou une fragilisation des assemblages. Contrairement aux idées reçues, une charpente endommagée ne nécessite pas toujours une dépose totale : dans de nombreux cas, un **renforcement ciblé** ou le **remplacement de quelques pièces de bois** suffit à redonner à votre toiture toute sa solidité pour les cinquante prochaines années.
+
+### Les 5 signes qui doivent vous alerter
+
+Un contrôle visuel régulier dans vos combles et depuis l'extérieur permet d'agir avant qu'un désordre mineur ne se transforme en sinistre structurel :
+
+- **Une ligne de faîtage ondulée ou creusée :** vue depuis la rue, une toiture qui « fait le ventre » signale souvent une panne faîtière ou intermédiaire qui fléchit sous la charge.
+- **Des tuiles qui se décalent ou glissent :** lorsque les chevrons ou les liteaux travaillent, la couverture perd son alignement d'origine et laisse passer l'eau.
+- **Des traces d'humidité sur les appuis de poutres :** les extrémités de pannes encastrées dans les murs en pierre ou les sablières en bas de pente sont très exposées aux infiltrations et au pourrissement.
+- **Des fissures profondes ou un craquement anormal :** lors des coups de Mistral ou des écarts thermiques brutaux, une pièce sous tension peut se fendre au niveau d'un nœud ou d'un assemblage tenon-mortaise.
+- **La présence de sciure ou de galeries :** signes d'une attaque d'insectes xylophages (capricornes, vrillettes) qui réduisent la section utile du bois.
+
+## Les principales techniques de réparation et de renforcement de charpente
+
+Chaque charpente — qu'elle soit traditionnelle en chêne, sapin ou pin Douglas, ou industrielle en fermettes — exige un diagnostic précis avant toute intervention. Chez **Artisan Winaud**, basé à **Loriol-sur-Drôme** et intervenant rapidement à **Valence**, Crest, Montélimar et dans toute la Drôme-Ardèche, nous adaptons la solution technique à l'état réel des bois.
+
+### 1. Le moisage et le doublage des pannes ou entraits
+
+Lorsqu'une panne intermédiaire ou un entrait présente un fléchissement modéré ou une fissure sans pourriture avancée, la technique du **moisage** est particulièrement efficace. Elle consiste à boulonner deux pièces de bois massif (souvent en pin Douglas traité classe 2) de part et d'autre de la poutre fragilisée, puis à reprendre le calage sous les chevrons. Cette opération évite le démontage complet du toit tout en doublant la capacité portante de la structure.
+
+### 2. Le remplacement partiel des chevrons, liteaux et sablières
+
+En cas d'infiltration prolongée autour d'une cheminée, d'une noue en zinc ou d'un solin fissuré, l'eau finit par ramollir les chevrons et les voliges. Nos charpentiers-couvreurs procèdent alors à une **dépose localisée des tuiles** et au **remplacement à l'identique** des bois dégradés :
+- Pose de **chevrons et liteaux neufs** traités fongicide et insecticide.
+- Mise en place d'un **écran de sous-toiture HPV** sur la zone reprise afin d'empêcher toute nouvelle infiltration due au vent ou à la neige poudreuse.
+- Réfection de la **zinguerie périphérique** (abergement, noue, gouttière) pour traiter la cause initiale de l'humidité.
+
+### 3. L'étaiement, le redressement et le traitement préventif
+
+Sur les bâtisses anciennes ou lors d'un projet d'aménagement de combles (ajout d'un isolant lourd en fibre de bois, création de trémie pour une fenêtre de toit Velux), il est parfois indispensable de redresser un versant affaissé à l'aide d'étais hydrauliques avant de poser des **jambes de force** ou des **contrefiches** complémentaires. Chaque pièce conservée reçoit en parallèle un traitement préventif ou curatif par pulvérisation et injection.
+
+## Conseils pratiques pour préserver votre charpente toute l'année
+
+Pour éviter les réparations d'urgence en plein hiver ou après un orage violent, adoptez quelques réflexes simples :
+
+1. **Inspectez vos combles deux fois par an**, idéalement après les pluies d'automne et après les grands froids, à la recherche d'auréoles sur les bois ou de condensation sous les tuiles.
+2. **Assurez une bonne ventilation sous couverture** grâce à des tuiles chatières et un faîtage à sec avec closoir ventilé : l'air qui circule assèche naturellement les bois de charpente.
+3. **Ne surchargez jamais une charpente ancienne** (pose de panneaux solaires, changement de modèle de tuiles pour un matériau plus lourd) sans calcul préalable de portance.
+4. **Faites vérifier vos points singuliers de zinguerie** (solins, chéneaux, abergements) : 80 % des dégradations de charpente proviennent d'une fuite d'étanchéité non détectée.
+
+## Un diagnostic gratuit et des travaux couverts par la garantie décennale
+
+Confier votre charpente et votre couverture à un professionnel local certifié est la meilleure protection pour votre patrimoine. Tous nos chantiers de reprise de charpente, couverture et zinguerie bénéficient de notre **garantie décennale** (10 ans), avec évacuation des gravats et nettoyage complet en fin d'intervention.
+
+Vous remarquez un affaissement de toiture, une poutre fissurée ou des traces d'humidité dans vos combles près de Loriol-sur-Drôme, Valence ou en Ardèche ? Contactez directement **Artisan Winaud** au **06 58 22 08 49** pour planifier un diagnostic gratuit sur place et recevoir un devis détaillé sans engagement.`
+  },
+  {
+    id: "securiser-rives-aretiers-toiture-mistral",
+    slug: "securiser-rives-aretiers-toiture-mistral-drome-ardeche",
+    title: "Rives de toiture et arêtiers : comment sécuriser votre couverture face au Mistral en Drôme-Ardèche ?",
+    excerpt: "Bords de toit exposés au vent, mortier fissuré sur les arêtiers, tuiles de rive décalées : découvrez les techniques durables pour protéger votre couverture et votre zinguerie.",
+    date: "2026-12-16",
+    author: "Winaud Artisan",
+    category: "Expertise Artisanale",
+    imageUrl: "/images/toiture.png",
+    content: `## Pourquoi les rives et arêtiers sont-ils les points faibles d'une toiture dans la vallée du Rhône ?
+
+Sur une maison en Drôme ou en Ardèche, le centre d'un pan de toiture est rarement le premier endroit où survient une fuite. Ce sont presque toujours les bordures — les **rives latérales** (côté pignon) — et les lignes de jonction saillantes entre deux versants — les **arêtiers** — qui cèdent en premier. Exposés de plein fouet aux rafales de Mistral, aux pluies battantes et aux écarts de température entre l'été caniculaire et les gelées d'hiver, ces points singuliers subissent des pressions aérodynamiques intenses.
+
+Lorsqu'une rafale s'engouffre sous une rive mal jointoyée ou qu'un mortier d'arêtier se fissure sous l'effet du gel, l'eau ruisselle directement le long des pignons, détrempe les chevrons de rive et finit par imbiber l'isolant des combles. Protéger ces zones stratégiques permet donc d'éviter des dégâts des eaux coûteux et de prolonger de plusieurs décennies la durée de vie de votre couverture.
+
+### Les signes d'alerte à surveiller depuis le sol ou les combles
+
+Un simple contrôle visuel à la jumelle depuis votre jardin permet déjà de repérer plusieurs anomalies caractéristiques :
+
+- **Des fissures ou éclats dans le mortier** qui maintient les tuiles de rive ou les tuiles d'arêtier, laissant parfois tomber des gravats dans les gouttières.
+- **Une tuile de rive décalée ou légèrement soulevée** après un coup de vent, créant une prise directe pour la prochaine tempête.
+- **Des coulures verdâtres ou des traces d'humidité** sur l'enduit du mur pignon juste sous le débord de toit.
+- **Un bois de bandeau ou de chevron de rive noirci**, signe que l'eau contourne la bordure de la couverture.
+
+## Sécuriser les rives de toiture : tuiles à rabat, mortier et zinguerie
+
+La rive assure la finition latérale du toit et protège les murs pignons contre le ruissellement. Selon l'architecture de votre habitation et le modèle de tuiles (romanes, mécaniques ou canal traditionnelles), plusieurs solutions techniques permettent d'obtenir une étanchéité fiable et durable.
+
+### Tuiles de rive à rabat ou rives maçonnées : quel choix ?
+
+Sur de nombreuses maisons anciennes de la vallée du Rhône, les tuiles de bordure étaient autrefois scellées au mortier de ciment. Avec le temps, le bois de charpente travaille légèrement alors que le ciment reste rigide : des microfissures apparaissent inévitablement. Aujourd'hui, lors d'une rénovation de couverture, nous privilégions la pose de **tuiles de rive à rabat** (avec retour vertical recouvrant le bandeau) fixées mécaniquement par vis inox avec rondelle d'étanchéité néoprène. Lorsque la maçonnerie traditionnelle s'impose en secteur protégé ou sur tuiles canal, nous utilisons un **mortier bâtard à la chaux**, plus souple et résistant au gel.
+
+### L'habillage et les bandes de rive en zinc ou aluminium laqué
+
+Pour protéger définitivement la charpente en bois et supprimer les corvées de peinture en hauteur, l'association d'une **planche de rive habillée en aluminium laqué ou en zinc** avec une bande de rive métallique pliée sur mesure offre une barrière infranchissable contre la pluie poussée par le vent. La zinguerie vient coiffer le haut du pignon et canalise l'eau directement vers la gouttière sans jamais mouiller le bois sous-jacent.
+
+## Réfection d'arêtiers : privilégier la pose à sec ventilée plutôt que le scellement
+
+L'arêtier forme l'angle sortant où se rencontrent deux pans d'un toit à quatre versants, fréquent sur les villas provençales de Loriol-sur-Drôme, Valence ou Montélimar. Comme pour le faîtage, le scellement traditionnel au mortier tend à s'effriter au bout de quinze à vingt ans.
+
+Pour une réparation durable, la norme professionnelle actuelle repose sur la **pose d'arêtier à sec ventilé** :
+
+1. **Dépose des anciennes tuiles arêtières** et purge complète du mortier dégradé sur les coupes de tuiles.
+2. **Fixation d'une lisse de rehausse en bois traité** le long de l'arête de charpente, à l'aide de pattes métalliques réglables.
+3. **Déroulage d'un closoir ventilé souple** en aluminium plissé : ses bords adhésifs en butyle épousent le galbe des tuiles pour bloquer la pluie et la neige poudreuse, tout en laissant circuler l'air sous couverture.
+4. **Fixation mécanique des tuiles d'arêtier** par clips ou vis tire-fond avec rondelle étanche, garantissant une résistance maximale aux coups de Mistral.
+
+## Fixation des tuiles et contrôle de la charpente en bordure de toit
+
+Sécuriser les bordures implique aussi de vérifier les deux premières rangées de tuiles adjacentes et le **liteaunage de rive**. Dans les secteurs venteux de la Drôme et de l'Ardèche, les règles de l'art (DTU) recommandent un **panetonnage ou clouage renforcé** des tuiles en périphérie du toit (rives, égout, faîtage et arêtiers). En remplaçant un liteau fatigué et en posant des crochets inox anti-soulèvement, on supprime le risque d'effet domino lors des tempêtes automnales ou hivernales.
+
+## Faites contrôler vos rives et arêtiers par Artisan Winaud
+
+Basée à **Loriol-sur-Drôme**, l'équipe d'**Artisan Winaud** intervient rapidement sur **Valence**, Livron-sur-Drôme, Crest, Montélimar et dans toute la Drôme-Ardèche pour diagnostiquer vos bordures de toiture, réparer vos arêtiers à sec, façonner votre zinguerie sur mesure ou réaliser une mise hors d'eau en urgence. Tous nos travaux de couverture, charpente et zinguerie sont couverts par notre **garantie décennale** et précédés d'un devis gratuit, clair et détaillé. Pour un contrôle préventif ou une intervention rapide, appelez directement le **06 58 22 08 49**.`
   }
 ];

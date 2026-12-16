@@ -28,7 +28,9 @@ const CITIES = [
   "valgorge", "saint-romain-de-lerps", "taulignan",
   "valaurie", "mirabel-et-blacons", "saint-sauveur-de-montagut",
   "crozes-hermitage", "saint-barthelemy-le-plane", "saint-jean-de-galaure",
-  "charmes-sur-l-herbasse", "alboussiere"
+  "charmes-sur-l-herbasse", "alboussiere",
+  "aouste-sur-sye", "beauchastel",
+  "eurre", "toulaud"
 ];
 
 const BASE_URL = "https://www.winaud-artisan.fr";
