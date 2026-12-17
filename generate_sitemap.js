@@ -30,7 +30,8 @@ const CITIES = [
   "crozes-hermitage", "saint-barthelemy-le-plane", "saint-jean-de-galaure",
   "charmes-sur-l-herbasse", "alboussiere",
   "aouste-sur-sye", "beauchastel",
-  "eurre", "toulaud"
+  "eurre", "toulaud",
+  "beauvallon", "saint-georges-les-bains"
 ];
 
 const BASE_URL = "https://www.winaud-artisan.fr";

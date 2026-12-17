@@ -129,6 +129,10 @@ const faqData = [
   {
     question: "Comment sécuriser les rives et arêtiers de votre toiture contre les rafales de Mistral en Drôme-Ardèche ?",
     answer: "Les rives et arêtiers sont les zones les plus exposées à l'arrachement par le vent et aux fissures dues au gel. Chez Artisan Winaud, nous remplaçons les mortiers fissurés par une pose à sec avec closoir ventilé sur les arêtiers, des tuiles de rive à rabat ou des bandes de rive en zinc ou aluminium laqué, et une fixation mécanique renforcée des tuiles en périphérie (panetonnage, vis inox ou crochets tempête) conforme aux normes en vallée du Rhône."
+  },
+  {
+    question: "Faut-il faire contrôler ou rénover sa toiture avant de poser des panneaux solaires ?",
+    answer: "Oui, c'est fortement recommandé. Des panneaux photovoltaïques ont une durée de vie de 25 à 35 ans : s'ils sont posés sur des tuiles poreuses, des liteaux fatigués ou sans écran de sous-toiture HPV, la moindre infiltration obligera à déposer puis reposer toute l'installation solaire. Artisan Winaud réalise un diagnostic gratuit de votre couverture, de la portance de la charpente, des abergements et de l'isolation avant travaux, sous garantie décennale."
   }
 ];
 

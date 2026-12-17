@@ -1190,5 +1190,62 @@ Sécuriser les bordures implique aussi de vérifier les deux premières rangées
 ## Faites contrôler vos rives et arêtiers par Artisan Winaud
 
 Basée à **Loriol-sur-Drôme**, l'équipe d'**Artisan Winaud** intervient rapidement sur **Valence**, Livron-sur-Drôme, Crest, Montélimar et dans toute la Drôme-Ardèche pour diagnostiquer vos bordures de toiture, réparer vos arêtiers à sec, façonner votre zinguerie sur mesure ou réaliser une mise hors d'eau en urgence. Tous nos travaux de couverture, charpente et zinguerie sont couverts par notre **garantie décennale** et précédés d'un devis gratuit, clair et détaillé. Pour un contrôle préventif ou une intervention rapide, appelez directement le **06 58 22 08 49**.`
+  },
+  {
+    id: "preparer-toiture-avant-panneaux-solaires",
+    slug: "preparer-renover-toiture-avant-panneaux-solaires-drome-ardeche",
+    title: "Toiture et panneaux solaires : pourquoi contrôler ou rénover votre couverture avant la pose ?",
+    excerpt: "Avant d'installer des panneaux photovoltaïques en Drôme ou Ardèche, vérifier l'état des tuiles, la charpente, l'écran sous-toiture HPV et la zinguerie évite des réparations coûteuses.",
+    date: "2026-12-17",
+    author: "Winaud Artisan",
+    category: "Guides et Tarifs",
+    imageUrl: "/images/toiture.png",
+    content: `## Installer des panneaux solaires : pourquoi l'état de la toiture passe en premier
+
+Grâce à un ensoleillement exceptionnel dans la vallée du Rhône, de plus en plus de propriétaires en Drôme et en Ardèche équipent leur maison de panneaux solaires photovoltaïques ou thermiques. Pourtant, une erreur fréquente consiste à lancer le chantier solaire sans faire inspecter la **couverture**, la **charpente** et la **zinguerie** par un couvreur qualifié au préalable.
+
+Une installation photovoltaïque est conçue pour produire pendant **25 à 35 ans**. Si vos tuiles ont déjà plus de 30 ans, si vos liteaux sont fragilisés ou si votre toit manque d'étanchéité secondaire, recouvrir le versant de panneaux revient à condamner l'accès à une zone vulnérable. Au moindre souci — tuile fissurée sous un rail, fuite lors d'un épisode cévenol, charpente qui fléchit — il faudra faire déposer puis reposer l'ensemble des modules par un électricien certifié avant toute intervention de dépannage toiture, doublant ainsi la facture globale.
+
+### Éviter le piège du démontage coûteux après la pose
+
+Faire contrôler — et si besoin rénover partiellement ou intégralement — le pan destiné aux capteurs solaires permet de partir sur une base saine pour plusieurs décennies. C'est aussi l'assurance de préserver la validité des garanties d'étanchéité et d'éviter les litiges entre installateur solaire et assureur habitation en cas d'infiltration.
+
+## Les 4 points techniques à vérifier avant la pose photovoltaïque
+
+Avant de fixer le moindre crochet sur votre toit à **Loriol-sur-Drôme**, **Valence**, Crest ou Montélimar, quatre vérifications s'imposent sur le terrain.
+
+### 1. L'état des tuiles, des liteaux et de l'écran de sous-toiture HPV
+
+Sur les maisons de Drôme-Ardèche couvertes en tuiles romanes ou en tuiles canal traditionnelles, les poseurs doivent soulever et parfois meuler certaines tuiles pour passer les pattes de fixation. Des tuiles rendues poreuses par les mousses ou microfissurées par le gel cassent net lors de cette manipulation.
+
+- **Remplacement préventif ou réfection du pan :** Si vos tuiles montrent des signes d'écaillage ou de farinage, il est plus économique de rénover le pan concerné avant la pose solaire.
+- **Contrôle des liteaux :** Les liteaux cloués depuis plus de 30 ans peuvent être fendus ou attaqués par l'humidité.
+- **Pose d'un écran de sous-toiture HPV :** L'installation d'une membrane Hautement Perméable à la Vapeur sous les liteaux offre une seconde barrière indispensable si de l'eau ou de la neige poudreuse s'infiltre sous les panneaux lors d'un coup de Mistral.
+
+### 2. La portance et la santé de la charpente en bois
+
+Un champ photovoltaïque ajoute en moyenne **15 à 20 kg par m²** sur le versant exposé (modules, rails aluminium et lestage éventuel), auxquels s'ajoute la prise au vent sous les rafales de la vallée du Rhône. Un contrôle visuel de la **charpente** dans les combles permet de vérifier :
+
+- l'absence de fléchissement des pannes et des chevrons ;
+- la bonne section des bois (fermettes industrielles ou charpente traditionnelle en chêne ou pin Douglas) ;
+- l'absence d'attaques d'insectes xylophages (capricornes, vrillettes) nécessitant un traitement préventif ou curatif avant de charger le toit.
+
+### 3. L'étanchéité de la zinguerie, des solins et des traversées de toit
+
+Le passage des câbles solaires vers l'onduleur dans les combles ou le garage nécessite une traversée de couverture parfaitement étanche, idéalement via une **tuile à douille** ou un **abergement en zinc ou plomb** façonné sur mesure. Profitez également du chantier pour contrôler les **noues**, les **solins de cheminée** et les **gouttières** : des chéneaux encombrés ou fissurés situés sous un pan solaire deviennent plus difficiles d'accès et exposent vos façades aux débordements.
+
+### 4. L'isolation des combles ou le Sarking : le bon moment pour agir
+
+Vous envisagez d'améliorer la performance thermique de votre habitation ? Si vous prévoyez une **isolation par l'extérieur (Sarking)** ou la remise à niveau de l'isolation sous rampants avec création d'un pare-vapeur continu, réalisez ces travaux impérativement **avant** l'arrivée des poseurs de panneaux solaires. Une fois les rails fixés, toute modification de la hauteur de couverture ou de la ventilation en sous-face devient complexe et onéreuse.
+
+## Pose en surimposition ou intégration au bâti : quel impact face au Mistral ?
+
+En rénovation résidentielle en Drôme et en Ardèche, la **pose en surimposition** (panneaux fixés sur des rails au-dessus des tuiles existantes) est aujourd'hui largement préférée à l'intégration au bâti, car elle préserve la continuité naturelle des tuiles et assure une meilleure ventilation sous les modules lors des fortes chaleurs estivales.
+
+Toutefois, cette technique exige une fixation mécanique rigoureuse des crochets dans les chevrons — et non dans de simples liteaux — ainsi qu'un **remplacement propre de toute tuile fissurée** durant l'opération. Un contrôle post-chantier permet aussi de s'assurer qu'aucun débris de meulage n'obstrue vos gouttières en zinc ou aluminium.
+
+## Demandez un contrôle complet à Artisan Winaud avant vos travaux
+
+Basée à **Loriol-sur-Drôme**, l'entreprise **Artisan Winaud** accompagne les particuliers autour de **Valence**, Livron-sur-Drôme, Crest, Montélimar et dans toute l'Ardèche avant tout projet solaire. Nous réalisons un **diagnostic gratuit** de votre couverture, charpente et zinguerie, effectuons les reprises nécessaires (remplacement de tuiles, pose d'écran HPV, démoussage ou traitement bois) et intervenons aussi en urgence pour tout dépannage toiture. Tous nos travaux sont couverts par notre **garantie décennale**. Pour planifier votre visite technique, appelez directement le **06 58 22 08 49**.`
   }
 ];
