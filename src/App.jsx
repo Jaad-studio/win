@@ -133,6 +133,10 @@ const faqData = [
   {
     question: "Faut-il faire contrôler ou rénover sa toiture avant de poser des panneaux solaires ?",
     answer: "Oui, c'est fortement recommandé. Des panneaux photovoltaïques ont une durée de vie de 25 à 35 ans : s'ils sont posés sur des tuiles poreuses, des liteaux fatigués ou sans écran de sous-toiture HPV, la moindre infiltration obligera à déposer puis reposer toute l'installation solaire. Artisan Winaud réalise un diagnostic gratuit de votre couverture, de la portance de la charpente, des abergements et de l'isolation avant travaux, sous garantie décennale."
+  },
+  {
+    question: "Posez-vous des toitures en bac acier ou en panneaux sandwich isolés pour garage, extension ou dépendance ?",
+    answer: "Oui, Artisan Winaud réalise la pose et la rénovation de couvertures en bac acier (avec feutre anti-condensation) et en panneaux sandwich isolés (40 à 100 mm) pour garages, extensions, carports et dépendances en Drôme et Ardèche. Nous assurons la vérification des pannes de charpente, la fixation renforcée en sommet d'onde contre le Mistral, ainsi que toute la zinguerie d'étanchéité (rives, faîtière, solins et gouttières) sous garantie décennale."
   }
 ];
 

@@ -1247,5 +1247,62 @@ Toutefois, cette technique exige une fixation mécanique rigoureuse des crochets
 ## Demandez un contrôle complet à Artisan Winaud avant vos travaux
 
 Basée à **Loriol-sur-Drôme**, l'entreprise **Artisan Winaud** accompagne les particuliers autour de **Valence**, Livron-sur-Drôme, Crest, Montélimar et dans toute l'Ardèche avant tout projet solaire. Nous réalisons un **diagnostic gratuit** de votre couverture, charpente et zinguerie, effectuons les reprises nécessaires (remplacement de tuiles, pose d'écran HPV, démoussage ou traitement bois) et intervenons aussi en urgence pour tout dépannage toiture. Tous nos travaux sont couverts par notre **garantie décennale**. Pour planifier votre visite technique, appelez directement le **06 58 22 08 49**.`
+  },
+  {
+    id: "toiture-bac-acier-panneaux-sandwich",
+    slug: "toiture-bac-acier-panneaux-sandwich-isoles-drome-ardeche",
+    title: "Toiture en bac acier ou panneaux sandwich isolés : éviter la condensation et réussir la pose en Drôme-Ardèche",
+    excerpt: "Garage, extension ou dépendance : découvrez comment choisir entre bac acier anti-condensation et panneaux sandwich isolés, gérer la charpente et la zinguerie face au Mistral.",
+    date: "2026-12-18",
+    author: "Winaud Artisan",
+    category: "Guides et Tarifs",
+    imageUrl: "/images/toiture.png",
+    content: `## Bac acier simple ou panneaux sandwich isolés : quelle couverture choisir ?
+
+En Drôme et en Ardèche, la couverture en tôle nervurée — appelée **bac acier** — connaît un succès grandissant pour couvrir un garage, une extension contemporaine, un abri de jardin, un hangar agricole ou une dépendance à faible pente. Légère, rapide à poser et économique, elle offre également une alternative fiable pour remplacer une vieille couverture vétuste.
+
+Toutefois, toutes les tôles de toiture ne se valent pas. Entre un bac acier simple peau, un bac acier équipé d'un feutre anti-condensation et des **panneaux sandwich isolés**, le choix technique détermine directement le confort thermique, l'acoustique et l'absence d'humidité à l'intérieur du bâtiment.
+
+### Le piège n°1 en Drôme-Ardèche : la condensation sous tôle
+
+Dans la vallée du Rhône, les nuits claires d'hiver et d'automne entraînent un refroidissement brutal de la tôle métallique, suivi d'un réchauffement rapide dès les premiers rayons du soleil. Lorsque l'air chaud et humide présent à l'intérieur d'un garage ou d'un atelier entre en contact avec la sous-face glacée d'un bac acier nu, il se transforme en gouttelettes d'eau : c'est le phénomène du point de rosée.
+
+Sans protection adaptée, cette condensation ruisselle le long des pentes et finit par goutter sur vos outils, vos véhicules ou vos bois de charpente, donnant l'illusion d'une fuite de toiture. Pour éviter ce désordre sur un bâtiment non chauffé mais ventilé, la pose d'un **bac acier avec régulateur de condensation** (feutre intissé collé en sous-face qui retient l'humidité avant de l'évaporer) est un minimum indispensable.
+
+### Isolation thermique et confort acoustique face à la pluie et la chaleur
+
+Pour une pièce habitable, une extension, un bureau ou un garage isolé, les **panneaux sandwich isolés** représentent la solution la plus performante. Ils associent deux parements en acier laqué (avec finition lisse ou aspect tuile selon les règles d'urbanisme locales) autour d'une âme isolante rigide en mousse polyuréthane ou PIR de **40 à 100 mm d'épaisseur**.
+
+Leurs bénéfices au quotidien sont immédiats :
+- **Suppression totale de la condensation** grâce à la rupture de pont thermique entre l'extérieur et l'intérieur.
+- **Confort d'été et d'hiver** : l'isolant limite la surchauffe sous les canicules de Valence ou Montélimar et conserve la chaleur en hiver.
+- **Atténuation acoustique nette** : la mousse absorbe les vibrations et réduit fortement le bruit des fortes averses ou de la grêle par rapport à une tôle simple.
+
+## Charpente, pente et résistance au Mistral : les règles de pose
+
+Une toiture métallique réussie repose d'abord sur une **charpente** saine et correctement dimensionnée. Même si le bac acier est bien plus léger que la tuile romane ou la tuile canal (environ 5 à 14 kg/m² selon le complexe choisi), l'entraxe des pannes en bois — généralement en sapin ou pin Douglas traité classe 2 — doit respecter les portées admises pour supporter les surcharges de neige et l'arrachement au vent.
+
+Concernant l'écoulement des eaux pluviales, le bac acier et les panneaux sandwich permettent de travailler sur de faibles pentes (souvent à partir de **5 à 7 %** selon la longueur de rampant et le recouvrement longitudinal), à condition d'utiliser des longueurs de plaques adaptées afin de limiter les recouvrements transversaux exposés aux remontées d'eau par capillarité.
+
+### Fixations en sommet d'onde, cavaliers et protection anti-arrachement
+
+Dans les couloirs venteux de Drôme-Ardèche soumis aux rafales de Mistral, la méthode de fixation est capitale :
+- **Visser impérativement en sommet d'onde** (sur la crête de la nervure) et jamais en creux d'onde, là où l'eau ruisselle en continu.
+- **Utiliser des cavaliers métalliques et vis autoperceuses à rondelle EPDM** : ils répartissent la pression d'appui sans écraser la nervure ni fissurer l'isolant, tout en garantissant l'étanchéité autour de chaque percement.
+- **Renforcer les fixations en périphérie** (rives, égout et faîtage) pour prévenir tout soulèvement lors des tempêtes automnales.
+
+## Zinguerie, solins et gouttières : garantir une étanchéité durable
+
+L'esthétique et la longévité d'une couverture en bac acier ou panneaux sandwich dépendent largement du soin apporté à la **zinguerie** et aux pliages de finition :
+
+1. **Bandes de rive et closoirs de faîtage :** Des closoirs profilés et une faîtière ventilée empêchent l'intrusion des oiseaux, des feuilles, de la poussière et de la neige poudreuse sous les ondes tout en assurant la ventilation du comble.
+2. **Solins d'étanchéité contre mur existant :** Lorsqu'une extension en panneau sandwich vient s'appuyer contre une façade en crépi ou en pierre, la pose d'un solin métallique avec joint élastomère et porte-solin évite toute infiltration le long du mur.
+3. **Gouttières en zinc ou en aluminium laqué :** Une surface métallique accélère la vitesse de ruissellement de l'eau de pluie. Il est donc essentiel de poser des gouttières et descentes largement dimensionnées, accompagnées d'une bavette d'égout ou d'un larmier pour éviter que l'eau ne remonte sous la rive basse.
+
+En cas d'infiltration sur une couverture métallique existante (vis oxydées, joint EPDM cuit par les UV, recouvrement mal étanché), une inspection rapide permet souvent d'effectuer un **dépannage toiture ciblé** avant que l'eau ne dégrade les pannes de charpente.
+
+## Faites appel à Artisan Winaud en Drôme et en Ardèche
+
+Installée à **Loriol-sur-Drôme**, l'entreprise **Artisan Winaud** intervient sur **Valence**, Livron-sur-Drôme, Crest, Tournon-sur-Rhône, Montélimar et dans toute la Drôme-Ardèche pour la pose, la rénovation et le dépannage de toitures en bac acier, panneaux sandwich isolés, tuiles romanes ou tuiles canal. Nous vérifions l'état de votre charpente, réalisons toute la zinguerie sur mesure et vous remettons un **devis gratuit** détaillé. Tous nos chantiers sont couverts par notre **garantie décennale**. Pour toute étude ou urgence toiture, appelez le **06 58 22 08 49**.`
   }
 ];

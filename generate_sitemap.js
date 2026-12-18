@@ -31,7 +31,8 @@ const CITIES = [
   "charmes-sur-l-herbasse", "alboussiere",
   "aouste-sur-sye", "beauchastel",
   "eurre", "toulaud",
-  "beauvallon", "saint-georges-les-bains"
+  "beauvallon", "saint-georges-les-bains",
+  "malissard", "mauves"
 ];
 
 const BASE_URL = "https://www.winaud-artisan.fr";
