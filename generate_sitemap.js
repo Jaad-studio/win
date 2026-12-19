@@ -32,7 +32,8 @@ const CITIES = [
   "aouste-sur-sye", "beauchastel",
   "eurre", "toulaud",
   "beauvallon", "saint-georges-les-bains",
-  "malissard", "mauves"
+  "malissard", "mauves",
+  "montvendre", "saint-laurent-du-pape"
 ];
 
 const BASE_URL = "https://www.winaud-artisan.fr";

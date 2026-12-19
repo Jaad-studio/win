@@ -1304,5 +1304,64 @@ En cas d'infiltration sur une couverture métallique existante (vis oxydées, jo
 ## Faites appel à Artisan Winaud en Drôme et en Ardèche
 
 Installée à **Loriol-sur-Drôme**, l'entreprise **Artisan Winaud** intervient sur **Valence**, Livron-sur-Drôme, Crest, Tournon-sur-Rhône, Montélimar et dans toute la Drôme-Ardèche pour la pose, la rénovation et le dépannage de toitures en bac acier, panneaux sandwich isolés, tuiles romanes ou tuiles canal. Nous vérifions l'état de votre charpente, réalisons toute la zinguerie sur mesure et vous remettons un **devis gratuit** détaillé. Tous nos chantiers sont couverts par notre **garantie décennale**. Pour toute étude ou urgence toiture, appelez le **06 58 22 08 49**.`
+  },
+  {
+    id: "toiture-gel-neige-hiver-drome-ardeche",
+    slug: "proteger-toiture-gel-neige-condensation-hiver-drome-ardeche",
+    title: "Toiture en hiver en Drôme-Ardèche : prévenir la gélivité des tuiles, la condensation et les dégâts du gel",
+    excerpt: "Cycles gel-dégel, neige poudreuse poussée par le Mistral, condensation sous combles et gouttières fissurées : les conseils concrets d'un couvreur pour passer l'hiver hors d'eau.",
+    date: "2026-12-19",
+    author: "Winaud Artisan",
+    category: "Conseils Entretien",
+    imageUrl: "/images/toiture.png",
+    content: `## Pourquoi l'hiver met-il les toitures à rude épreuve en Drôme et en Ardèche ?
+
+Si la vallée du Rhône profite d'un climat clément une grande partie de l'année, l'hiver expose les couvertures de **Loriol-sur-Drôme**, **Valence**, Crest, Montélimar et des contreforts ardéchois à des contraintes sévères. L'alternance entre journées ensoleillées et nuits gélives crée des cycles de dilatation et de contraction répétés sur les tuiles, la zinguerie et les scellements maçonnés.
+
+S'y ajoutent les rafales de **Mistral glacial**, capables de glisser la neige poudreuse sous des tuiles déplacées, ainsi que les épisodes de neige lourde sur le Royans, le Vercors ou le plateau ardéchois. Anticiper ces risques évite une fuite en plein mois de janvier et préserve votre charpente.
+
+## 1. La gélivité des tuiles en terre cuite : comprendre et stopper l'éclatement
+
+Les maisons de Drôme-Ardèche sont majoritairement couvertes de **tuiles romanes** ou de **tuiles canal**. Saine et peu poreuse, une tuile évacue l'eau sans l'absorber. Après vingt à quarante ans d'exposition aux UV, à la pollution et aux mousses, sa couche protectrice s'érode.
+
+### Le mécanisme du gel dans les tuiles poreuses
+
+Les lichens et mousses retiennent l'humidité au cœur de la terre cuite. Sous zéro degré, l'eau emprisonnée dans les pores gèle et gonfle d'environ 9 %, provoquant :
+- **Le feuilletage ou l'écaillage** de la surface des tuiles ;
+- **Des microfissures invisibles depuis le sol**, qui fendent la tuile lors du dégel ;
+- **Un décalage de couverture**, ouvrant une voie d'eau directe vers les liteaux et l'isolant.
+
+Un contrôle suivi du remplacement ciblé des tuiles fissurées s'impose. Dès le retour d'un temps doux et sec, un **démoussage professionnel sans haute pression** complété par un **traitement hydrofuge** imperméabilisant redonne son effet perlant à la toiture.
+
+## 2. Neige poudreuse et condensation : le rôle de l'écran HPV et de l'isolation
+
+En hiver, toute humidité au plafond ne vient pas forcément d'une tuile cassée : deux autres causes exigent un contrôle de la sous-toiture.
+
+### Bloquer la neige poudreuse poussée par le Mistral
+
+Sous vent fort, la neige fine s'infiltre sous les emboîtements de tuiles ou par un faîtage scellé fissuré, puis fond au redoux dans l'isolant. Seul un **écran de sous-toiture HPV** (Hautement Perméable à la Vapeur), posé sur les chevrons lors d'une réfection et associé à un **faîtage à sec avec closoir ventilé**, forme une barrière efficace.
+
+### Éviter la condensation dans la charpente et l'isolation
+
+Quand l'écart thermique entre l'intérieur chauffé et l'extérieur dépasse 20 °C, la vapeur d'eau migre vers les combles. Sans **pare-vapeur continu** ni ventilation suffisante, elle condense sous les tuiles froides et ruisselle le long des chevrons.
+
+Pour protéger votre **charpente en bois** et votre isolation :
+1. Vérifiez que les **tuiles chatières** et grilles d'égout ne sont ni bouchées ni recouvertes par l'isolant soufflé.
+2. Surveillez l'apparition d'auréoles sombres sur les pannes, voliges et sablières.
+3. Lors d'une rénovation complète, envisagez une **isolation par l'extérieur (Sarking)** pour supprimer les ponts thermiques.
+
+## 3. Zinguerie, gouttières et solins : les points sensibles au gel
+
+En hiver, la **zinguerie** subit le poids des pluies froides, la dilatation thermique et les bouchons de glace. Des feuilles mortes oubliées dans une **gouttière en zinc ou aluminium**, une **noue** ou un chéneau retiennent l'eau stagnante : en gelant, elle écarte les crochets ou fissure les **soudures à l'étain**.
+
+Les **solins de rive** et **abergements de cheminée** au vieux mortier sont aussi vulnérables : l'eau infiltrée fait éclater le joint au premier gel. Un contrôle annuel des descentes pluviales, des raccords de fenêtres de toit Velux et des solins prévient la majorité des sinistres.
+
+## 4. Que faire en cas de fuite ou de tuile fissurée en plein hiver ?
+
+Si une tache humide ou une tuile déplacée apparaît après un coup de vent, **ne montez jamais sur un toit humide, givré ou verglacé** : le risque de chute est majeur. Coupez l'électricité si l'eau approche d'un luminaire, protégez le sol et contactez un couvreur équipé. Une **mise hors d'eau rapide** (bâchage professionnel ou remplacement des tuiles cassées) stoppe les infiltrations avant toute réparation durable.
+
+## Faites contrôler votre toiture par Artisan Winaud en Drôme-Ardèche
+
+Implanté à **Loriol-sur-Drôme**, **Artisan Winaud** intervient à **Valence**, Livron-sur-Drôme, Crest, Montélimar, Tournon-sur-Rhône et dans toute la Drôme-Ardèche pour l'entretien hivernal, la recherche de fuite, le **dépannage toiture d'urgence**, la réparation de charpente et la zinguerie sur mesure. Nos travaux bénéficient de la **garantie décennale** et d'un **devis gratuit** détaillé. Appelez directement le **06 58 22 08 49**.`
   }
 ];
