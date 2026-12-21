@@ -141,6 +141,10 @@ const faqData = [
   {
     question: "Comment protéger sa toiture contre le gel, la neige poudreuse et la condensation hivernale en Drôme-Ardèche ?",
     answer: "Pour éviter l'éclatement des tuiles poreuses sous l'effet du gel, les infiltrations de neige poudreuse poussée par le Mistral et la condensation dans les combles, il est essentiel de remplacer les tuiles fissurées avant l'hiver, de vérifier la ventilation sous couverture (tuiles chatières, closoir ventilé et écran de sous-toiture HPV) et de maintenir des gouttières et chéneaux propres aux soudures saines. En cas de fuite ou de dégât hivernal, Artisan Winaud réalise un diagnostic gratuit et intervient rapidement en Drôme et Ardèche sous garantie décennale."
+  },
+  {
+    question: "Comment entretenir et rénover un chéneau encaissé en zinc pour éviter les fuites en Drôme-Ardèche ?",
+    answer: "Un chéneau encaissé reçoit un volume d'eau important lors des orages cévenols : s'il est obstrué par des feuilles ou si ses soudures à l'étain se fissurent, l'eau déborde directement sous les tuiles et pourrit la sablière de charpente. Artisan Winaud assure le nettoyage, la reprise de soudures, la pose de crapaudines et trop-pleins sur les boîtes à eau, ainsi que la réfection sur mesure en zinc (avec joints de dilatation) ou en membrane EPDM, le tout couvert par notre garantie décennale."
   }
 ];
 

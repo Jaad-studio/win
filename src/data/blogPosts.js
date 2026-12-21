@@ -1363,5 +1363,61 @@ Si une tache humide ou une tuile déplacée apparaît après un coup de vent, **
 ## Faites contrôler votre toiture par Artisan Winaud en Drôme-Ardèche
 
 Implanté à **Loriol-sur-Drôme**, **Artisan Winaud** intervient à **Valence**, Livron-sur-Drôme, Crest, Montélimar, Tournon-sur-Rhône et dans toute la Drôme-Ardèche pour l'entretien hivernal, la recherche de fuite, le **dépannage toiture d'urgence**, la réparation de charpente et la zinguerie sur mesure. Nos travaux bénéficient de la **garantie décennale** et d'un **devis gratuit** détaillé. Appelez directement le **06 58 22 08 49**.`
+  },
+  {
+    id: "cheneau-encaisse-zinc-etancheite-drome-ardeche",
+    slug: "cheneau-encaisse-zinc-boite-a-eau-etancheite-drome-ardeche",
+    title: "Chéneau encaissé et boîte à eau en zinc : comment éviter les débordements et infiltrations en Drôme-Ardèche ?",
+    excerpt: "Soudure fissurée, joint de dilatation absent, feuilles dans la boîte à eau : découvrez comment entretenir et rénover un chéneau encaissé avant qu'il n'endommage votre charpente.",
+    date: "2026-12-21",
+    author: "Winaud Artisan",
+    category: "Expertise Artisanale",
+    imageUrl: "/images/zinguerie.png",
+    content: `## Qu'est-ce qu'un chéneau encaissé et pourquoi est-il si sensible aux fuites ?
+
+Contrairement à une gouttière pendante fixée en bordure de toiture par des crochets, le **chéneau encaissé** est un canal d'évacuation intégré directement dans la structure du toit : il repose entre deux pans de couverture, derrière un mur acrotère ou sur un entablement en pierre. Très répandu sur les maisons de village anciennes de la vallée du Rhône, les bâtiments mitoyens et les extensions contemporaines autour de **Loriol-sur-Drôme** et **Valence**, il offre une finition architecturale discrète mais exige une **zinguerie** irréprochable.
+
+Lorsqu'une gouttière extérieure déborde, l'eau tombe simplement dans le jardin ou ruisselle sur la façade. À l'inverse, lorsque l'eau stagne ou déborde dans un chéneau encaissé lors d'un **épisode cévenol** ou d'un orage d'été en Drôme-Ardèche, elle passe immédiatement par-dessus les relevés d'étanchéité et s'infiltre à l'intérieur du bâtiment. En quelques semaines, l'humidité détrempe l'isolation des combles et attaque directement la **sablière** et les extrémités de chevrons de la **charpente**.
+
+### Les 4 causes les plus fréquentes de fuite sur un chéneau
+
+Lors de nos interventions de **dépannage toiture** et de recherche de fuite en Drôme et en Ardèche, quatre défauts reviennent systématiquement :
+
+1. **L'absence ou le blocage des joints de dilatation :** Sous l'effet des écarts thermiques entre les canicules estivales et les gelées hivernales, le zinc se dilate et se rétracte. Un chéneau de grande longueur soudé d'un seul tenant sans joint de dilatation finit inévitablement par se fissurer ou déchirer ses brasures à l'étain.
+2. **L'obstruction de la boîte à eau et de la crapaudine :** Les feuilles mortes, aiguilles de pin et mousses emportées par la pluie bouchent la naissance d'évacuation. En hiver, l'eau retenue gèle et fait céder les soudures.
+3. **Une contre-pente ou une fonçure bois dégradée :** Si le support en volige ou en bois sous le zinc a pris l'eau, il se déforme et crée une cuvette où l'eau stagne en permanence, accélérant la corrosion du métal.
+4. **Des relevés de zinguerie trop bas :** Sans hauteur suffisante côté tuiles ni bande d'égout adaptée, une pluie violente poussée par le Mistral remonte sous le premier rang de couverture.
+
+## Rénover un chéneau encaissé : zinc façonné sur mesure ou membrane EPDM ?
+
+Lorsque le colmatage ponctuel au mastic ne suffit plus — un bricolage provisoire qui craque rapidement au soleil — deux techniques durables permettent de remettre votre évacuation pluviale aux normes.
+
+### 1. La réfection traditionnelle en zinc sur mesure
+
+Le zinc laminé reste la référence pour les chéneaux de maisons traditionnelles et en secteur protégé. Un couvreur-zingueur qualifié procède à la dépose des premières rangées de tuiles, contrôle et remplace si besoin le plancher support en bois traité, puis façonne les éléments sur mesure :
+
+- **Respect d'une pente minimale** (au moins 0,5 à 1 cm par mètre) vers les naissances d'eau ;
+- **Assemblage par brasure à l'étain** sur métal soigneusement décapé, complété par des **ressauts ou joints de dilatation** dès que la longueur dépasse les seuils normatifs ;
+- **Pose de pattes coulissantes** permettant au zinc de travailler librement sans contrainte mécanique.
+
+### 2. L'étanchéité par membrane EPDM sur chéneau maçonné
+
+Sur les chéneaux larges en béton, en pierre ou sur les toits-terrasses, la pose d'une **membrane EPDM** monocouche offre une alternative très fiable. Sans soudure sur la longueur et hautement élastique, elle absorbe les mouvements du bâti et résiste aux UV comme au gel pendant plusieurs décennies.
+
+### Boîte à eau, trop-plein de sécurité et crapaudine : le trio indispensable
+
+Pour sécuriser durablement votre couverture contre les pluies torrentielles de la Drôme et de l'Ardèche, la sortie du chéneau doit toujours être équipée :
+
+- D'une **boîte à eau** dimensionnée pour absorber les pics d'orage sans refoulement ;
+- D'une **crapaudine** (grille filtrante amovible) qui retient les feuilles tout en laissant filer l'eau ;
+- D'un **trop-plein visible en façade** : en cas de bouchon imprévu, il évacue le surplus vers l'extérieur et vous alerte visuellement avant qu'une fuite n'apparaisse au plafond.
+
+## Les bons réflexes d'entretien tout au long de l'année
+
+Un contrôle préventif de vos chéneaux deux fois par an — à la fin de l'automne après la chute des feuilles et au printemps après les derniers gels — évite la majorité des sinistres. Profitez de cette vérification pour inspecter l'état du **démoussage** en bas de pente et la propreté des raccords autour des fenêtres de toit ou cheminées. Si vous observez des auréoles en haut d'un mur intérieur, une coulure sous corniche ou un débordement lors d'une averse, n'attendez pas que la charpente soit touchée.
+
+## Confiez votre zinguerie à Artisan Winaud sous garantie décennale
+
+Basé à **Loriol-sur-Drôme**, **Artisan Winaud** intervient rapidement à **Valence**, Livron-sur-Drôme, Crest, Montélimar, Privas, Tournon-sur-Rhône et dans toute la Drôme-Ardèche pour le nettoyage, la réparation de soudures, la création de boîtes à eau et la réfection complète de chéneaux encaissés. Tous nos travaux de couverture, charpente et zinguerie sont couverts par notre **garantie décennale** et précédés d'un **devis gratuit** sur place. Pour un diagnostic ou un dépannage rapide, appelez directement le **06 58 22 08 49**.`
   }
 ];

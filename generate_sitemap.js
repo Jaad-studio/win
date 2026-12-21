@@ -33,7 +33,8 @@ const CITIES = [
   "eurre", "toulaud",
   "beauvallon", "saint-georges-les-bains",
   "malissard", "mauves",
-  "montvendre", "saint-laurent-du-pape"
+  "montvendre", "saint-laurent-du-pape",
+  "charpey", "flaviac"
 ];
 
 const BASE_URL = "https://www.winaud-artisan.fr";
