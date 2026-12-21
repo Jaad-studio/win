@@ -145,6 +145,10 @@ const faqData = [
   {
     question: "Comment entretenir et rénover un chéneau encaissé en zinc pour éviter les fuites en Drôme-Ardèche ?",
     answer: "Un chéneau encaissé reçoit un volume d'eau important lors des orages cévenols : s'il est obstrué par des feuilles ou si ses soudures à l'étain se fissurent, l'eau déborde directement sous les tuiles et pourrit la sablière de charpente. Artisan Winaud assure le nettoyage, la reprise de soudures, la pose de crapaudines et trop-pleins sur les boîtes à eau, ainsi que la réfection sur mesure en zinc (avec joints de dilatation) ou en membrane EPDM, le tout couvert par notre garantie décennale."
+  },
+  {
+    question: "Intervenez-vous pour rénover l'étanchéité et la zinguerie d'une lucarne ou d'un chien-assis ?",
+    answer: "Oui, Artisan Winaud réalise la rénovation complète des lucarnes et chiens-assis en Drôme et Ardèche : réfection des noues latérales, façonnage sur mesure de l'habillage des jouées en zinc ou aluminium laqué, reprise de l'abergement bas, isolation thermique contre les ponts thermiques et contrôle de la charpente d'enchevêtrure, le tout couvert par notre garantie décennale."
   }
 ];
 

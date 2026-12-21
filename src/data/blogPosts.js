@@ -1419,5 +1419,69 @@ Un contrôle préventif de vos chéneaux deux fois par an — à la fin de l'aut
 ## Confiez votre zinguerie à Artisan Winaud sous garantie décennale
 
 Basé à **Loriol-sur-Drôme**, **Artisan Winaud** intervient rapidement à **Valence**, Livron-sur-Drôme, Crest, Montélimar, Privas, Tournon-sur-Rhône et dans toute la Drôme-Ardèche pour le nettoyage, la réparation de soudures, la création de boîtes à eau et la réfection complète de chéneaux encaissés. Tous nos travaux de couverture, charpente et zinguerie sont couverts par notre **garantie décennale** et précédés d'un **devis gratuit** sur place. Pour un diagnostic ou un dépannage rapide, appelez directement le **06 58 22 08 49**.`
+  },
+  {
+    id: "renovation-lucarne-chien-assis-toiture",
+    slug: "renovation-lucarne-chien-assis-zinguerie-drome-ardeche",
+    title: "Rénovation de lucarne et chien-assis : préserver charpente, couverture et étanchéité en Drôme-Ardèche",
+    excerpt: "Jouées en zinc fissurées, noues encrassées, pont thermique ou charpente fragilisée : nos conseils concrets pour rénover et étancher votre lucarne de toit.",
+    date: "2026-12-20",
+    author: "Winaud Artisan",
+    category: "Expertise Artisanale",
+    imageUrl: "/images/charpente.png",
+    content: `## Lucarne, chien-assis et œil-de-bœuf : un atout patrimonial exposé aux intempéries
+
+Très présentes sur les maisons de maître, les bâtisses de bourg et les fermes rénovées de **Loriol-sur-Drôme**, **Valence**, Crest ou du piémont ardéchois, les lucarnes de toit — qu'il s'agisse d'une **lucarne rampante (chien-assis)**, d'une **lucarne à capucine** ou d'une **lucarne jacobine** — apportent lumière naturelle et cachet architectural aux combles aménagés. Toutefois, contrairement à une simple fenêtre de toit encastrée dans la pente, une lucarne crée une véritable saillie hors du versant principal.
+
+Cette architecture multiplie les angles rentrants, les raccords verticaux et les jonctions entre bois, maçonnerie et couverture. Sous l'effet du **Mistral** dans la vallée du Rhône, des pluies battantes cévenoles et des cycles gel-dégel hivernaux, ces points singuliers deviennent souvent la première source d'infiltration d'eau et de déperdition thermique dans les combles.
+
+### Les 4 zones sensibles à surveiller sur une lucarne
+
+Lors d'un diagnostic de **couverture** et de **zinguerie**, quatre points concentrent la majorité des sinistres :
+
+1. **Les noues de raccordement (noues de lucarne) :** ces deux petits couloirs inclinés collectent l'eau qui descend du toit principal autour du chapeau de la lucarne. Encombrés par des feuilles ou des mousses, ils débordent facilement sous les tuiles voisines.
+2. **Les jouées latérales :** exposées de plein fouet au vent et au soleil, les jouées en bardage bois, enduit ou zinc vieillissent plus vite que le reste du toit. Une lame fendue ou un joint sec laisse l'humidité pénétrer directement dans l'ossature.
+3. **L'appui de fenêtre et l'abergement bas :** la bavette en plomb ou en zinc assurant la jonction entre le bas de la menuiserie et les tuiles romanes ou canal peut se fissurer ou se soulever après une rafale de Mistral.
+4. **Le faîtage et le fronton :** sur une lucarne à deux pans, le raccord du faîtage avec le versant principal exige un closoir ventilé ou un solin parfaitement façonné.
+
+## Charpente et couverture : reprendre une lucarne dans les règles de l'art
+
+Rénover une lucarne vieillissante ne consiste pas à poser un simple cordon de mastic en façade. Lorsque l'eau s'est infiltrée derrière les jouées ou sous les noues, les **chevrons d'enchevêtrure**, les potelets de charpente et les liteaux adjacents sont souvent fragilisés par l'humidité ou les insectes xylophages.
+
+### Contrôle structurel de la charpente d'enchevêtrure
+
+Avant toute reprise d'étanchéité, notre équipe dépose les tuiles périphériques et l'ancien habillage afin d'inspecter le bois porteur :
+
+- Remplacement à l'identique des pièces attaquées par la pourriture (potelets, sablière de jouée, chevrons de croupe ou de noue) avec du bois traité classe 2 ;
+- Application d'un traitement préventif ou curatif sur les assemblages conservés ;
+- Vérification de l'assise sur la panne intermédiaire pour éviter tout affaissement de la menuiserie.
+
+### Couverture du chapeau et raccord aux tuiles existantes
+
+Selon l'architecture de la maison en Drôme ou en Ardèche, le chapeau de la lucarne peut être couvert en **tuiles plates**, en **tuiles romanes ou canal** assorties au versant principal, ou en **zinc à joint debout** lorsque la pente est très faible. La pose d'un **écran de sous-toiture HPV** continu jusque sur les jouées crée une seconde barrière indispensable contre la neige poudreuse et les pluies horizontales.
+
+## Zinguerie des jouées et isolation thermique : le duo confort et longévité
+
+Autrefois habillées d'un simple enduit ou de planches peintes nécessitant un entretien périlleux en hauteur, les jouées de lucarnes gagnent aujourd'hui à recevoir un **habillage en zinc quartz, zinc prépatiné ou aluminium laqué** façonné sur mesure.
+
+### Pourquoi habiller les jouées en zinc ou aluminium laqué ?
+
+- **Étanchéité durable :** les pliages à joint debout ou à tasseaux et les **soudures à l'étain** suppriment les fissures liées aux mouvements du bois et résistent plus de 40 ans sans peinture.
+- **Zéro entretien :** fini le ponçage et les lasures tous les trois ans sur échafaudage.
+- **Esthétique soignée :** les teintes s'accordent avec vos gouttières, bandeaux de rive et menuiseries existantes.
+
+### Supprimer les ponts thermiques et la condensation
+
+Une lucarne ancienne est souvent un véritable radiateur inversé en hiver et une source de surchauffe l'été. Lors de la réfection extérieure, il est très efficace d'intégrer un isolant mince performant ou des panneaux rigides de **fibre de bois** ou de laine minérale derrière le pare-pluie des jouées et sous la toiture du chapeau, complétés par un **pare-vapeur continu** côté intérieur afin d'éviter toute condensation sur la charpente.
+
+## Dépannage toiture et démarches en mairie (PLU / secteur ABF)
+
+Si vous observez une tache d'humidité au plafond autour de votre lucarne, un ruissellement le long de la fenêtre après un orage ou une feuille de zinc décollée par le vent, contactez sans attendre un couvreur équipé pour une **mise hors d'eau rapide** et une recherche de fuite ciblée.
+
+Par ailleurs, si vos travaux modifient l'aspect extérieur de la lucarne (changement de matériau d'habillage, création d'un chien-assis ou remplacement de menuiserie par un modèle différent), une **Déclaration Préalable de travaux (DP)** en mairie est requise, avec avis de l'Architecte des Bâtiments de France dans les centres historiques protégés de Drôme-Ardèche.
+
+## Faites inspecter vos lucarnes par Artisan Winaud en Drôme-Ardèche
+
+Basée à **Loriol-sur-Drôme**, l'entreprise **Artisan Winaud** accompagne les propriétaires à **Valence**, Livron-sur-Drôme, Crest, Montélimar, Privas, Tournon-sur-Rhône et dans toute la Drôme-Ardèche pour la rénovation de lucarnes et chiens-assis, la reprise de charpente, l'isolation des jouées, la zinguerie sur mesure et le **dépannage toiture en urgence**. Tous nos chantiers sont précédés d'un **devis gratuit** et couverts par notre **garantie décennale**. Appelez directement le **06 58 22 08 49**.`
   }
 ];

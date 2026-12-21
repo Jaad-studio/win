@@ -34,7 +34,8 @@ const CITIES = [
   "beauvallon", "saint-georges-les-bains",
   "malissard", "mauves",
   "montvendre", "saint-laurent-du-pape",
-  "charpey", "flaviac"
+  "charpey", "flaviac",
+  "peyrins", "meysse"
 ];
 
 const BASE_URL = "https://www.winaud-artisan.fr";
